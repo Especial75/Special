@@ -1,0 +1,67 @@
+.main-header {
+    font-family: serif;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    z-index: 100;
+}
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo a {
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+    color: #007bff;
+    transition: 0.2s ease;
+}
+.nav-links a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: #007bff;
+    transition: 0.2s;
+}
+.nav-links a:hover {
+    color: #007bff;
+}
+@media (max-width: 600px) {
+    .nav-links a {
+        margin-left: 15px;
+        font-size: 15px;
+    }
+}
+
+.blog-footer {
+    background: #f9f9f9;
+    border-top: 1px solid #e5e5e5;
+    padding: 20px 0;
+    color: #666;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 40px;
+}
+.blog-footer p {
+    margin: 0;
+    letter-spacing: 0.3px;
+}
+.heart {
+    display: inline-block;
+    animation: heartbeat 1.3s ease-in-out infinite;
+}
+@keyframes heartbeat {
+    0% {transform: scale(1);}
+    20% {transform: scale(1.18);}
+    40% {transform: scale(1);}
+    60% {transform: scale(1.18);}
+    100% {transform: scale(1);}
+}
